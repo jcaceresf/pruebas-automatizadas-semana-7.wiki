@@ -1,7 +1,7 @@
 ## Escenarios con generación de pool de datos aleatorios a priori
 ### 01: Al loggearse y crear un post, este está en la interfaz de administrador
-- 00: Con datos de título y contenido vacíos.
-- 01: Con datos de título y contenido tipo alfa de longitud 1 aleatorios.
+- 00: Con datos de título y contenido tipo alfa de longitud 1 aleatorios.
+- 01: Con datos de título y contenido tipo alfa de longitud 20 aleatorios.
 - 02: Con datos de título y contenido tipo alfa de longitud 50 aleatorios.
 - 03: Con datos de título y contenido tipo alfa de longitud 100 aleatorios. 
 
