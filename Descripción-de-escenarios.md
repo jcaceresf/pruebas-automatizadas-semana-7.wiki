@@ -1,51 +1,69 @@
 ## Escenarios con generación de pool de datos aleatorios a priori
 ### 01: Al loggearse y crear un post, este está en la interfaz de administrador
-- 00: Con datos de título y contenido tipo alfa de longitud 1 aleatorios.
-- 01: Con datos de título y contenido tipo alfa de longitud 20 aleatorios.
-- 02: Con datos de título y contenido tipo alfa de longitud 50 aleatorios.
+- 00: Con datos de título y contenido tipo alfanumérico de longitud 10 aleatorios.
+- 01: Con datos de título y contenido tipo numérico de longitud 20 aleatorios.
+- 02: Con datos de título y contenido tipo string incluidos caracteres especiales de longitud 30 aleatorios.
 - 03: Con datos de título y contenido tipo alfa de longitud 100 aleatorios. 
 
 ### 02: Al loggearse, borrar todos los posts, crear uno nuevo y publicarlo, este se encuentra en la interfaz de administrador
-- 00: Con datos de título y contenido tipo alfa de longitud 1 aleatorios.
-- 01: Con datos de título y contenido tipo alfa de longitud 20 aleatorios.
-- 02: Con datos de título y contenido tipo alfa de longitud 50 aleatorios.
-- 03: Con datos de título y contenido tipo alfa de longitud 100 aleatorios. 
+- 00: Con datos de título y contenido tipo alfanumérico de longitud 10 aleatorios.
+- 01: Con datos de título y contenido tipo numérico de longitud 20 aleatorios.
+- 02: Con datos de título y contenido tipo string incluidos caracteres especiales de longitud 30 aleatorios.
+- 03: Con datos de título y contenido tipo alfa de longitud 100 aleatorios.  
 
 ### 03: Iniciar sesión, crear un post, editarlo y listarlo
-- 00: Con datos de título y contenido tipo alfa de longitud 1 aleatorios.
-- 01: Con datos de título y contenido tipo alfa de longitud 20 aleatorios.
-- 02: Con datos de título y contenido tipo alfa de longitud 50 aleatorios.
+- 00: Con datos de título y contenido tipo alfanumérico de longitud 10 aleatorios.
+- 01: Con datos de título y contenido tipo numérico de longitud 20 aleatorios.
+- 02: Con datos de título y contenido tipo string incluidos caracteres especiales de longitud 30 aleatorios.
 - 03: Con datos de título y contenido tipo alfa de longitud 100 aleatorios. 
 
 ### 07: El usuario inicia sesión, crea un post, luego elimina todos los posts, crea un post nuevo y los lista en el blog.
-- 00: Con datos de título y contenido tipo alfa de longitud 1 aleatorios.
-- 01: Con datos de título y contenido tipo alfa de longitud 20 aleatorios.
-- 02: Con datos de título y contenido tipo alfa de longitud 50 aleatorios.
-- 03: Con datos de título y contenido tipo alfa de longitud 100 aleatorios. 
+- 00: Con datos de título y contenido tipo alfanumérico de longitud 10 aleatorios.
+- 01: Con datos de título y contenido tipo numérico de longitud 20 aleatorios.
+- 02: Con datos de título y contenido tipo string incluidos caracteres especiales de longitud 30 aleatorios.
+- 03: Con datos de título y contenido tipo alfa de longitud 100 aleatorios.  
 
 ### 09: El usuario inicia sesión, crea un post y lo publica, cambia el acceso, cierra sesión y los lista en el blog.
-- 00: Con datos de título y contenido tipo alfa de longitud 1 aleatorios.
-- 01: Con datos de título y contenido tipo alfa de longitud 20 aleatorios.
-- 02: Con datos de título y contenido tipo alfa de longitud 50 aleatorios.
+- 00: Con datos de título y contenido tipo alfanumérico de longitud 10 aleatorios.
+- 01: Con datos de título y contenido tipo numérico de longitud 20 aleatorios.
+- 02: Con datos de título y contenido tipo string incluidos caracteres especiales de longitud 30 aleatorios.
 - 03: Con datos de título y contenido tipo alfa de longitud 100 aleatorios. 
 
 ### 12: El usuario inicia sesión, elimina todos los posts, crea un nuevo post, agrega una imagen a este post, lista los posts en el blog, luego lista los posts en la interfaz de administrador, despublica el post, elimina la imagen del post y lista los post nuevamente en el blog.
-- 00: Con datos de título y contenido tipo alfa de longitud 1 aleatorios.
-- 01: Con datos de título y contenido tipo alfa de longitud 20 aleatorios.
-- 02: Con datos de título y contenido tipo alfa de longitud 50 aleatorios.
+- 00: Con datos de título y contenido tipo alfanumérico de longitud 10 aleatorios.
+- 01: Con datos de título y contenido tipo numérico de longitud 20 aleatorios.
+- 02: Con datos de título y contenido tipo string incluidos caracteres especiales de longitud 30 aleatorios.
 - 03: Con datos de título y contenido tipo alfa de longitud 100 aleatorios. 
 
 ## Escenarios con generación de pool de datos dinámicos (en runtime)
 ### 01: Al loggearse y crear un post, este está en la interfaz de administrador
-- 00: Con datos de título y contenido tipo alfa de longitud 1 aleatorios.
-- 01: Con datos de título y contenido tipo alfa de longitud 20 aleatorios.
-- 02: Con datos de título y contenido tipo alfa de longitud 50 aleatorios.
+- 00: Con datos de título y contenido tipo alfanumérico de longitud 10 aleatorios.
+- 01: Con datos de título y contenido tipo numérico de longitud 20 aleatorios.
+- 02: Con datos de título y contenido tipo string incluidos caracteres especiales de longitud 30 aleatorios.
 - 03: Con datos de título y contenido tipo alfa de longitud 100 aleatorios. 
 
 ### 02: Al loggearse, borrar todos los posts, crear uno nuevo y publicarlo, este se encuentra en la interfaz de administrador
-- 00: Con datos de título y contenido tipo alfa de longitud 1 aleatorios.
-- 01: Con datos de título y contenido tipo alfa de longitud 20 aleatorios.
-- 02: Con datos de título y contenido tipo alfa de longitud 50 aleatorios.
+- 00: Con datos de título y contenido tipo alfanumérico de longitud 10 aleatorios.
+- 01: Con datos de título y contenido tipo numérico de longitud 20 aleatorios.
+- 02: Con datos de título y contenido tipo string incluidos caracteres especiales de longitud 30 aleatorios.
+- 03: Con datos de título y contenido tipo alfa de longitud 100 aleatorios. 
+
+### 12: El usuario inicia sesión, crea un nuevo post, agrega una imagen a este post, lista los posts en el blog, luego lista los posts en la interfaz de administrador, despublica el post, elimina la imagen del post y lista los post nuevamente.
+- 00: Con datos de título y contenido tipo alfanumérico de longitud 10 aleatorios.
+- 01: Con datos de título y contenido tipo numérico de longitud 20 aleatorios.
+- 02: Con datos de título y contenido tipo string incluidos caracteres especiales de longitud 30 aleatorios.
+- 03: Con datos de título y contenido tipo alfa de longitud 100 aleatorios. 
+
+### 18: login, eliminar posts, crear nuevo post, agregarle imagen y listar en el blog
+- 00: Con datos de título y contenido tipo alfanumérico de longitud 10 aleatorios.
+- 01: Con datos de título y contenido tipo numérico de longitud 20 aleatorios.
+- 02: Con datos de título y contenido tipo string incluidos caracteres especiales de longitud 30 aleatorios.
+- 03: Con datos de título y contenido tipo alfa de longitud 100 aleatorios. 
+
+### 20: login, crear post, listar posts en interfaz administrador y crear nuevo post.
+- 00: Con datos de título y contenido tipo alfanumérico de longitud 10 aleatorios.
+- 01: Con datos de título y contenido tipo numérico de longitud 20 aleatorios.
+- 02: Con datos de título y contenido tipo string incluidos caracteres especiales de longitud 30 aleatorios.
 - 03: Con datos de título y contenido tipo alfa de longitud 100 aleatorios. 
 
 ## Escenarios aleatorios 
