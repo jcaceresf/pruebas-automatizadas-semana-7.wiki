@@ -5,6 +5,24 @@
 - 02: Con datos de título y contenido tipo alfa de longitud 50 aleatorios.
 - 03: Con datos de título y contenido tipo alfa de longitud 100 aleatorios. 
 
+### 07: El usuario inicia sesión, crea un post, luego elimina todos los posts, crea un post nuevo y los lista en el blog.
+- 00: Con datos de título y contenido tipo alfa de longitud 1 aleatorios.
+- 01: Con datos de título y contenido tipo alfa de longitud 20 aleatorios.
+- 02: Con datos de título y contenido tipo alfa de longitud 50 aleatorios.
+- 03: Con datos de título y contenido tipo alfa de longitud 100 aleatorios. 
+
+### 09: El usuario inicia sesión, crea un post y lo publica, cambia el acceso, cierra sesión y los lista en el blog.
+- 00: Con datos de título y contenido tipo alfa de longitud 1 aleatorios.
+- 01: Con datos de título y contenido tipo alfa de longitud 20 aleatorios.
+- 02: Con datos de título y contenido tipo alfa de longitud 50 aleatorios.
+- 03: Con datos de título y contenido tipo alfa de longitud 100 aleatorios. 
+
+### 12: El usuario inicia sesión, elimina todos los posts, crea un nuevo post, agrega una imagen a este post, lista los posts en el blog, luego lista los posts en la interfaz de administrador, despublica el post, elimina la imagen del post y lista los post nuevamente en el blog.
+- 00: Con datos de título y contenido tipo alfa de longitud 1 aleatorios.
+- 01: Con datos de título y contenido tipo alfa de longitud 20 aleatorios.
+- 02: Con datos de título y contenido tipo alfa de longitud 50 aleatorios.
+- 03: Con datos de título y contenido tipo alfa de longitud 100 aleatorios. 
+
 ## Escenarios con generación de pool de datos dinámicos (en runtime)
 ### 01: Al loggearse y crear un post, este está en la interfaz de administrador
 - 03: Con datos de título y contenido tipo alfa de longitud 100 aleatorios. 
